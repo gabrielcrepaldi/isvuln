@@ -9,6 +9,7 @@ use App\Http\Controllers\NvdController;
 use App\Http\Controllers\VirusTotalController;
 use App\Http\Controllers\EvidenceFileController;
 use App\Http\Controllers\AuditLogController;
+use App\Http\Controllers\LogViewerController;
 
 // Public
 Route::get('/', function () {
@@ -56,6 +57,9 @@ Route::middleware(['auth', 'verified'])->group(function () {
 
         // Audit log — read-only, append-only. Index route only.
         Route::get('/audit', [AuditLogController::class, 'index'])->name('audit.index');
+
+        // Application log tail — read-only, admin-only. No file param → no traversal.
+        Route::get('/logs', [LogViewerController::class, 'index'])->name('logs.index');
     });
 
 });
