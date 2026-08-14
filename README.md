@@ -56,11 +56,11 @@ Built as a hands-on learning project bridging full-stack web development and cyb
 
 | Layer | Technology |
 |---|---|
-| Backend | Laravel 13, PHP 8.3 |
-| Database | MariaDB 10.11 |
+| Backend | Laravel 13, PHP |
+| Database | MariaDB |
 | Frontend | Tailwind CSS, Alpine.js, ApexCharts |
 | Auth & Access | Laravel Breeze, Spatie Laravel Permission |
-| Server | AlmaLinux 10, Nginx, PHP-FPM, SELinux (enforcing) |
+| Server | AlmaLinux, Nginx, PHP-FPM, SELinux |
 | TLS | Let's Encrypt via Certbot |
 | Mail | SMTP |
 
