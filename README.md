@@ -4,7 +4,7 @@ A full-stack security audit management platform built from a bare AlmaLinux serv
 
 Built as a hands-on learning project bridging full-stack web development and cybersecurity, by a Cybersecurity graduate.
 
-**Live demo:** [isvuln.isdevelopers.com.br](https://isvuln.isdevelopers.com.br)
+
 
 ---
 
